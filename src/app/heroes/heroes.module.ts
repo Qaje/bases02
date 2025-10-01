@@ -9,8 +9,6 @@ import { CommonModule } from '@angular/common';
   imports: [
     // BrowserModule,
     CommonModule
-
-
   ],
   exports: [Hero,List],
 })
